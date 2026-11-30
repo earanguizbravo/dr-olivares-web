@@ -75,7 +75,8 @@ h1 span{display:block;color:var(--gold);font-style:italic;font-weight:400}
 .ba-cap{margin-top:2rem;text-align:center;font-size:.75rem;color:var(--muted)}
 
 /* Beneficios */
-.benefits{background:var(--navy-d)}
+.benefits{background:#0b0b0b}
+.how{background:var(--navy-d)}
 .b-grid{display:grid;gap:1rem;margin-top:2.2rem}
 .b-item{padding:1.4rem 1.3rem;border-left:2px solid var(--gold);background:rgba(255,255,255,.04)}
 .b-item h3{font-size:1.35rem;margin-bottom:.3rem}
@@ -189,6 +190,19 @@ footer p{max-width:46rem;margin:0 auto .8rem}
  </div>
 </header>
 
+<section class="reel"><div class="wrap">
+ <div>
+  <p class="kicker" style="color:var(--gold-l)">Míralo en video</p>
+  <h2>Una transformación real, en menos de 30 segundos.</h2>
+  <p class="sub">Así se ve el proceso y el cambio en una paciente del Dr. Olivares, con su consentimiento.</p>
+ </div>
+ <div class="reel-frame">
+  <video id="rv" poster="reel-poster.jpg" playsinline preload="none"><source src="reel-minilipopapada.mp4" type="video/mp4"></video>
+  <button class="reel-play" id="rp" aria-label="Reproducir video"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+  <div class="reel-ctrl" id="rc"><button id="rpause" type="button">Pausar</button><button id="rmute" type="button">Activar sonido</button></div>
+ </div>
+</div></section>
+
 <section class="benefits"><div class="wrap">
  <p class="kicker">Lo que obtienes</p>
  <h2>Cuatro razones para elegir esta técnica</h2>
@@ -200,26 +214,13 @@ footer p{max-width:46rem;margin:0 auto .8rem}
  </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="how"><div class="wrap">
  <p class="kicker">Cómo funciona</p>
  <h2>De la consulta al resultado</h2>
  <div class="steps">
   <div class="step"><h3>Preevaluación gratuita</h3><p>Nos escribes por WhatsApp y evaluamos tu caso. Te decimos con honestidad si este tratamiento es para ti.</p></div>
   <div class="step"><h3>Sesión de 30 minutos</h3><p>Con anestesia local, el láser ayuda a tratar la grasa bajo el mentón. Sales caminando.</p></div>
   <div class="step"><h3>Control y cuidados</h3><p>Te entregamos indicaciones claras y revisamos tu evolución para cuidar el resultado.</p></div>
- </div>
-</div></section>
-
-<section class="reel"><div class="wrap">
- <div>
-  <p class="kicker" style="color:var(--gold-l)">Míralo en video</p>
-  <h2>Una transformación real, en menos de 30 segundos.</h2>
-  <p class="sub">Así se ve el proceso y el cambio en una paciente del Dr. Olivares, con su consentimiento.</p>
- </div>
- <div class="reel-frame">
-  <video id="rv" poster="reel-poster.jpg" playsinline preload="none"><source src="reel-minilipopapada.mp4" type="video/mp4"></video>
-  <button class="reel-play" id="rp" aria-label="Reproducir video"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-  <div class="reel-ctrl" id="rc"><button id="rpause" type="button">Pausar</button><button id="rmute" type="button">Activar sonido</button></div>
  </div>
 </div></section>
 
